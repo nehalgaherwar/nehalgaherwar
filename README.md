@@ -1,264 +1,93 @@
-<!-- ===================== HEADER BANNER ===================== -->
-<div align="center">
+<p align="center"><img src="https://raw.githubusercontent.com/sample-user/sample-user/HEAD/assets/sponsors/singularity-hero.svg" alt="Nehal Gaherwar. Cinematic title card: a black hole whose accretion disk is drawn from 1,717 contributions, one particle per day." width="100%"></p>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=260&section=header&text=Nehal%20Gaherwar&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=IT%20Student%20%E2%80%A2%20Python%20%26%20Data%20Science%20%E2%80%A2%20Open%20Source&descSize=18&descAlignY=62" width="100%" alt="header" />
+<p align="center"><b>Nehal Gaherwar</b> · &quot;Knowledge cancels fear. Every line of code is another step towards innovation.&quot;</p>
 
-<a href="https://github.com/nehalgaherwar">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&multiline=false&width=780&height=50&lines=Hi+%F0%9F%91%8B+I'm+Nehal+Gaherwar;IT+Student+%F0%9F%8E%93+%7C+Python+%26+Data+Science+%F0%9F%90%8D;Open+Source+Contributor+%F0%9F%8C%B1;Exploring+AI%2FML+%F0%9F%A4%96+%7C+Solving+DSA+%F0%9F%A7%A9;Hackathon+Enthusiast+%F0%9F%8F%86;Knowledge+cancels+the+fear.+%E2%9C%A8" alt="Typing SVG" />
-</a>
+<p align="center"><a href="https://nehalgaherwar.github.io/"><img src="https://raw.githubusercontent.com/sample-user/sample-user/HEAD/assets/links/website.svg" alt="nehalgaherwar.github.io" height="28"></a> <a href="mailto:nehalgaherwar23@gmail.com"><img src="https://raw.githubusercontent.com/sample-user/sample-user/HEAD/assets/links/email.svg" alt="nehalgaherwar23@gmail.com" height="28"></a></p>
 
-<br/><br/>
+> **Mission brief.** # 👋 Hey, I'm Nehal Gaherwar!
 
-![Profile Views](https://komarev.com/ghpvc/?username=nehalgaherwar&label=Profile%20Views&color=0e75b6&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/nehalgaherwar?style=for-the-badge&logo=github&color=2c5364)
-![Stars](https://img.shields.io/github/stars/nehalgaherwar?style=for-the-badge&logo=github&color=f5c518)
-![Repos](https://img.shields.io/github/search/nehalgaherwar/nehalgaherwar?style=for-the-badge&label=Repos&color=blueviolet&query=user%3Anehalgaherwar)
+### 🚀 Aspiring Software Developer | B.Tech IT Student | Tech Enthusiast
 
-<br/>
+I'm a passionate and curious **Information Technology student** who loves exploring technology, solving real-world problems, and transforming innovative ideas into practical solutions through code.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nehal-gaherwar-854073378)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/nehalsingh_rajput_)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nehalgaherwar23@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nehalgaherwar)
+Currently pursuing my **B.Tech in Information Technology** at Ratan Tata Maharashtra State Skill University (RTMSSU), Nagpur, I'm continuously working on strengthening my technical foundations, building projects, participating in hackathons, and exploring emerging technologies.
 
-</div>
+I believe in learning by building, experimenting with new technologies, and collaborating with developers to create meaningful solutions.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3&section=header" width="100%" alt="divider" />
+## 💻 About Me
 
-## 💫 About Me
+- 🎓 Pursuing B.Tech in Information Technology.
+- 👨‍💻 Passionate about Software Development and Problem Solving.
+- 🌱 Currently strengthening my skills in Data Structures & Algorithms.
+- 🔐 Exploring Cybersecurity, Ethical Hacking & Penetration Testing.
+- 🤖 Interested in Artificial Intelligence, Machine Learning & AI Automation.
+- 📊 Exploring Data Science and Data Engineering.
+- 🌍 Interested in Open Source Contributions and Google Summer of Code (GSoC).
+- 🏆 Actively participating in Hackathons and Developer Communities.
+- 🤝 Open to collaborating on innovative projects and open-source initiatives.
+- 🎯 Focused on continuous learning, practical experience, and professional growth.
 
-<img align="right" width="300" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" />
+## 🛠️ Technical Skills
 
-```python
-class Nehal:
-    def __init__(self):
-        self.name     = "Nehal Gaherwar"
-        self.role     = "IT Student"
-        self.focus    = ["Python", "Data Science", "AI/ML", "DSA"]
-        self.loves    = ["Open Source", "Hackathons", "Building Projects"]
-        self.learning = "Something new every day"
-        self.motto    = "Knowledge cancels the fear."
+**Programming Languages**
+- Java
+- Python
+- JavaScript
 
-    def say_hi(self):
-        print("Thanks for stopping by! Let's build something awesome 🚀")
+**Web Development**
+- HTML5
+- CSS3
+- JavaScript
 
-Nehal().say_hi()
-```
+**Technologies & Tools**
+- Git & GitHub
+- Linux / Red Hat Linux
+- VS Code
+- OpenCV
+- AI Development Tools
 
-- 🚀 Passionate about building innovative projects and exploring **AI/ML**
-- 🧩 Solving problems with **Data Structures & Algorithms**
-- 🏆 Taking part in **hackathons**
-- 🌱 Currently learning, building, and contributing to open source
+**Areas of Interest**
+- Software Engineering
+- Data Science & Data Engineering
+- Artificial Intelligence & Automation
+- Cybersecurity & Ethical Hacking
+- Data Structures & Algorithms
 
-> ✨ **"Knowledge cancels the fear."**
+## 🚀 What I'm Working On
 
-<br clear="right"/>
+- Building practical software development projects.
+- Exploring AI-powered applications and automation.
+- Developing computer vision and intelligent surveillance solutions.
+- Improving problem-solving skills through DSA.
+- Learning cybersecurity fundamentals and penetration testing.
+- Contributing to open-source projects and developer communities.
 
-## ⚡ Quick Facts
+## 🏆 Community & Achievements
 
-<div align="center">
+- Google Developer Groups (GDG) on Campus – Organizer.
+- Microsoft Certified: Fabric Data Engineer Associate.
+- Hackathon participant and technology enthusiast.
+- Actively involved in developer events, technical workshops, and collaborative projects.
 
-| 🎓 Education | 💻 Main Language | 🧠 Interest | 🌍 Open To |
-|:---:|:---:|:---:|:---:|
-| IT Student | Python 🐍 | AI / ML | Open Source & Hackathons |
+## 🤝 Let's Connect
 
-</div>
+I'm always excited to connect with developers, innovators, and technology enthusiasts.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3&section=header" width="100%" alt="divider" />
+- **GitHub:** https://github.com/nehalgaherwar
+- **LinkedIn:** https://www.linkedin.com/in/nehal-gaherwar-854073378/
+- **Instagram:** https://www.instagram.com/nehalsingh_rajput_/
 
-## 💻 Tech Stack
+## ⚡ My Philosophy
 
-<div align="center">
+> "Knowledge cancels fear. Every line of code is another step towards innovation."
 
-**🗣️ Languages**<br/>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,ts,html,css&perline=8" alt="Languages" />
+**Keep Learning | Keep Building | Keep Innovating 🚀**
 
-**⚙️ Frameworks & Libraries**<br/>
-<img src="https://skillicons.dev/icons?i=fastapi,nextjs,nodejs,react,tailwind,bootstrap&perline=6" alt="Frameworks" />
+#### Telemetry for mission backers
 
-**🗄️ Databases**<br/>
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb,firebase&perline=4" alt="Databases" />
+<p align="center"><img src="https://raw.githubusercontent.com/sample-user/sample-user/HEAD/assets/sponsors/singularity-panel.svg" alt="Mission telemetry for Horizon XII: 12 years on GitHub, 1,717 contributions in the last 12 months, longest streak 13 days." width="100%"></p>
 
-**☁️ Cloud & DevOps**<br/>
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp,git,github,linux&perline=6" alt="Cloud" />
+<p align="center"><b>No mission reaches the horizon alone. Every sponsor extends the flight.</b></p>
 
-**📊 Data Science & AI**<br/>
-<img src="https://skillicons.dev/icons?i=numpy,pandas,pytorch,jupyter&perline=4" alt="Data science" />
+<p align="center"><img src="https://raw.githubusercontent.com/sample-user/sample-user/HEAD/assets/sponsors/singularity-end.svg" alt="End of transmission. Thank you for fuelling the mission." width="100%"></p>
 
-**🎨 Design & Tools**<br/>
-<img src="https://skillicons.dev/icons?i=ai,ps,figma,vscode&perline=4" alt="Design" />
-&nbsp;
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3&section=header" width="100%" alt="divider" />
-
-## 📈 Skill Progress
-
-<!-- Edit these percentages to match your own level -->
-
-<div align="center">
-
-| Skill | Progress |
-|:---|:---|
-| 🐍 Python | ![](https://progress-bar.dev/85/?width=300) |
-| 🧩 DSA | ![](https://progress-bar.dev/70/?width=300) |
-| 🤖 AI / ML | ![](https://progress-bar.dev/60/?width=300) |
-| 🌐 Web Development | ![](https://progress-bar.dev/70/?width=300) |
-| ☁️ Cloud | ![](https://progress-bar.dev/50/?width=300) |
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3&section=header" width="100%" alt="divider" />
-
-## 🎯 Currently Focused On
-
-<div align="center">
-
-| 🔭 Learning | 🛠️ Building | 🤝 Contributing |
-|:---:|:---:|:---:|
-| AI / ML & Deep Learning | Python & Data Science projects | Open source repositories |
-| Advanced DSA | Full-stack apps (Next.js + FastAPI) | Hackathon teams |
-
-</div>
-
-## 🗺️ My Roadmap
-
-- [x] Learn programming fundamentals (C, C++, Java, Python)
-- [x] Explore web development (JavaScript, TypeScript, Next.js)
-- [x] Start contributing to open source
-- [ ] Master DSA and competitive problem solving
-- [ ] Build and deploy AI/ML projects
-- [ ] Win a hackathon 🏆
-- [ ] Earn a cloud certification (AWS / Azure / GCP)
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3&section=header" width="100%" alt="divider" />
-
-## 🚀 Featured Projects
-
-<!-- Replace "your-repo-name" with your real repo names. Pin cards update automatically. -->
-
-<div align="center">
-
-<a href="https://github.com/nehalgaherwar/your-repo-name-1">
-  <img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=nehalgaherwar&repo=your-repo-name-1&theme=tokyonight&hide_border=true" alt="Project 1" />
-</a>
-<a href="https://github.com/nehalgaherwar/your-repo-name-2">
-  <img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=nehalgaherwar&repo=your-repo-name-2&theme=tokyonight&hide_border=true" alt="Project 2" />
-</a>
-<a href="https://github.com/nehalgaherwar/your-repo-name-3">
-  <img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=nehalgaherwar&repo=your-repo-name-3&theme=tokyonight&hide_border=true" alt="Project 3" />
-</a>
-<a href="https://github.com/nehalgaherwar/your-repo-name-4">
-  <img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=nehalgaherwar&repo=your-repo-name-4&theme=tokyonight&hide_border=true" alt="Project 4" />
-</a>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3&section=header" width="100%" alt="divider" />
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="190" src="https://github-readme-stats.shion.dev/api?username=nehalgaherwar&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&show_icons=true" alt="GitHub stats" />
-<img height="190" src="https://github-readme-stats.shion.dev/api/top-langs/?username=nehalgaherwar&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=nehalgaherwar&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nehalgaherwar&theme=tokyonight" alt="Profile details" width="48%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nehalgaherwar&theme=tokyonight" alt="Repos per language" width="48%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nehalgaherwar&theme=tokyonight" alt="Most commit language" width="48%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nehalgaherwar&theme=tokyonight" alt="Stats" width="48%" />
-
-</div>
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nehalgaherwar&theme=tokyo-night&hide_border=true&area=true&custom_title=Nehal%27s%20Contribution%20Graph" alt="Contribution graph" width="100%" />
-
-</div>
-
-## 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=nehalgaherwar&theme=onedark&no-frame=true&no-bg=true&margin-w=10&column=7" alt="Trophies" />
-
-</div>
-
-## 🔝 Top Contributed Repos
-
-<div align="center">
-
-<img src="https://github-contributor-stats.vercel.app/api?username=nehalgaherwar&limit=5&theme=merko&combine_all_yearly_contributions=true" alt="Top contributed repos" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3&section=header" width="100%" alt="divider" />
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<!-- Needs the Platane/snk GitHub Action to generate the "output" branch -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nehalgaherwar/nehalgaherwar/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nehalgaherwar/nehalgaherwar/output/github-contribution-grid-snake.svg" />
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/nehalgaherwar/nehalgaherwar/output/github-contribution-grid-snake.svg" />
-</picture>
-
-</div>
-
-## 🎲 Fun Facts
-
-<details>
-<summary><b>👉 Click to expand</b></summary>
-<br/>
-
-- 🎯 I believe every bug is just a lesson in disguise
-- 🌙 Code feels better with a cup of chai ☕
-- 🧠 I love turning "I don't know" into "I just learned it"
-- 🤝 Open source is my favourite way to learn from others
-
-</details>
-
-## ✍️ Random Dev Quote
-
-<div align="center">
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3&section=header" width="100%" alt="divider" />
-
-## 🤝 Let's Collaborate
-
-I'm always open to:
-
-- 🌱 Open source contributions
-- 🏆 Hackathon teaming
-- 🤖 AI/ML and Data Science project ideas
-- 💬 Chatting about DSA, Python, or tech in general
-
-<div align="center">
-
-<br/>
-
-### ⭐ If you like my work, give my repos a star! ⭐
-
-[![Visitors](https://komarev.com/ghpvc/?username=nehalgaherwar&icon=5&color=6)](https://visitcount.itsvg.in)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=26&fontColor=ffffff&fontAlignY=65" width="100%" alt="footer" />
-
-<sub>Proudly created with <a href="https://gprm.itsvg.in">GPRM</a> ❤️</sub>
-
-</div>
